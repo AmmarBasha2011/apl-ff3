@@ -1,20 +1,20 @@
 {
-  "name": "ff3",
-  "package": "ff3",
-  "version": "1.0.0",
-  "title": "مكتبة ff3 — مكتبة ff3 للغة APL للغة APL",
-  "description": "مكتبة ff3 للغة APL. كلمات عربية للغة APL تلف حزمة ff3.",
-  "entry": "ff3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ff3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ff3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ff3"
+ "name": "ff3",
+ "package": "ff3",
+ "version": "1.0.0",
+ "title": "مكتبة ff3 للغة APL",
+ "description": "مكتبة ff3 للغة APL. كلمات عربية للغة APL تلف حزمة ff3.",
+ "entry": "ff3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ff3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ff3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ff3"
 }
