@@ -3,7 +3,7 @@
  "package": "ff3",
  "version": "1.0.0",
  "title": "مكتبة ff3 للغة APL",
- "description": "مكتبة ff3 للغة APL. كلمات عربية للغة APL تلف حزمة ff3.",
+ "description": "تشفير يحافظ على الصيغة بمعيار FF3 بأسماء عربية: فكّ التشفير مع مفتاح تعديل.",
  "entry": "ff3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
